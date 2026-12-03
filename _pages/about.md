@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a first-year PhD candidate in the HKUST NLP Group at the Hong Kong University of Science and Technology, advised by Professor Junxian He. I graduated from Shanghai Jiao Tong University (SJTU) in June 2024 with a B.Eng. (2020–2024).
+I am a first-year PhD candidate in the HKUST NLP Group at the Hong Kong University of Science and Technology, advised by Professor Junxian He. Professor He also advised me during my undergraduate studies at Shanghai Jiao Tong University (SJTU). I graduated from SJTU in June 2024 with a B.Eng. (2020–2024).
 
 My research focuses on natural language processing and machine learning. My research interests include LLM Reasoning and Reinforcement Learning, Hallucination in Vision-Language Models, and LLM Truthfulness and Interpretability.
 
@@ -18,6 +18,7 @@ My research focuses on natural language processing and machine learning. My rese
   - Supervisor: Professor Junxian He
 - **B.Eng.**, Shanghai Jiao Tong University, 2020–2024
   - Graduated in June 2024
+  - Previously advised by Professor Junxian He during undergraduate studies
 - **Zhiyuan Honor Scholarship**, Shanghai Jiao Tong University
 
 ## Research Experience
@@ -40,12 +41,12 @@ My research focuses on natural language processing and machine learning. My rese
 
 ### 2025
 
-1. **SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond** (2025). First author. Published on Arxiv. Co-authors: Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He.
-2. **On the Perception Bottleneck of VLMs for Chart Understanding** (2025). First author. Published on Arxiv. Co-authors: Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He.
+1. **SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond** (2025). First author. Published on Arxiv. Co-authors: Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He. It has a GitHub code repository.
+2. **On the Perception Bottleneck of VLMs for Chart Understanding** (2025). First author. Published on Arxiv. Co-authors: Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He. GitHub code repository: Vision4Chart.
 
 ### 2024
 
-3. **On the Universal Truthfulness Hyperplane Inside LLMs** (2024). First author. Published at EMNLP 2024. Co-authors: Shiqi Chen, Yu Cheng, Junxian He.
+3. **On the Universal Truthfulness Hyperplane Inside LLMs** (2024). First author. Published at EMNLP 2024. Co-authors: Shiqi Chen, Yu Cheng, Junxian He. GitHub code repository: Universal_Truthfulness_Hyperplane.
 4. **In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation** (2024). Co-author. Published at ICML 2024. Authors: Shiqi Chen, Miao Xiong, Junteng Liu, Zhengxuan Wu, Teng Xiao, Siyang Gao, Junxian He.
 
 ### 2023
