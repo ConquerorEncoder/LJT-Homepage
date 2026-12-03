@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a first-year PhD candidate in the HKUST NLP Group at the Hong Kong University of Science and Technology, advised by Professor Junxian He. Professor He also advised me during my undergraduate studies at Shanghai Jiao Tong University (SJTU). I graduated from SJTU in June 2024 with a B.Eng. (2020–2024).
+I am a first-year PhD candidate in the HKUST NLP Group at the Hong Kong University of Science and Technology, led by Professor Junxian He. Professor He is my PhD supervisor and also advised me during my undergraduate studies at Shanghai Jiao Tong University (SJTU). I graduated from SJTU in June 2024 with a B.Eng. (2020–2024).
 
 My research focuses on natural language processing and machine learning. My research interests include LLM Reasoning and Reinforcement Learning, Hallucination in Vision-Language Models, and LLM Truthfulness and Interpretability.
 
@@ -15,6 +15,7 @@ My research focuses on natural language processing and machine learning. My rese
 
 - **Ph.D. in Computer Science**, Hong Kong University of Science and Technology, 2024–Present
   - First-year PhD candidate, HKUST NLP Group
+  - HKUST NLP Group focuses on natural language processing research and is led by Professor Junxian He
   - Supervisor: Professor Junxian He
 - **B.Eng.**, Shanghai Jiao Tong University, 2020–2024
   - Graduated in June 2024
@@ -23,10 +24,10 @@ My research focuses on natural language processing and machine learning. My rese
 
 ## Research Experience
 
-- **Research Intern**, MINIMAX, February 2025–Present
-- **Research Intern**, Tencent WXG, June 2024–September 2024
+- **Research Intern**, MINIMAX (AI/technology company), February 2025–Present
+- **Research Intern**, Tencent WXG (Division of Tencent), June 2024–September 2024
   - Advisor: Zifei Shan
-- **Research Intern**, Shanghai AI Lab, June 2023–December 2023
+- **Research Intern**, Shanghai AI Lab (AI research laboratory), June 2023–December 2023
   - Advisor: Prof. Yu Cheng
 
 ## Skills and Research Interests
@@ -46,13 +47,13 @@ My research focuses on natural language processing and machine learning. My rese
 
 ### 2024
 
-3. **On the Universal Truthfulness Hyperplane Inside LLMs** (2024). First author. Published at EMNLP 2024. Co-authors: Shiqi Chen, Yu Cheng, Junxian He. GitHub code repository: Universal_Truthfulness_Hyperplane.
-4. **In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation** (2024). Co-author. Published at ICML 2024. Authors: Shiqi Chen, Miao Xiong, Junteng Liu, Zhengxuan Wu, Teng Xiao, Siyang Gao, Junxian He.
+3. **On the Universal Truthfulness Hyperplane Inside LLMs** (2024). First author. Published at EMNLP 2024 (Conference on Empirical Methods in Natural Language Processing). Co-authors: Shiqi Chen, Yu Cheng, Junxian He. GitHub code repository: Universal_Truthfulness_Hyperplane.
+4. **In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation** (2024). Co-author. Published at ICML 2024 (International Conference on Machine Learning). Authors: Shiqi Chen, Miao Xiong, Junteng Liu, Zhengxuan Wu, Teng Xiao, Siyang Gao, Junxian He.
 
 ### 2023
 
-5. **C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models** (2023). Co-author. Published at NeurIPS 2023. Authors: Yuzhen Huang, Yuzhuo Bai, Zhihao Zhu, Junlei Zhang, Jinghan Zhang, Tangjun Su, Junteng Liu, Chuancheng Lv, Yikai Zhang, Jiayi Lei, Yao Fu, Maosong Sun, Junxian He.
-6. **Composing Parameter-Efficient Modules with Arithmetic Operations** (2023). Co-author. Published at NeurIPS 2023. Authors: Jinghan Zhang, Shiqi Chen, Junteng Liu, Junxian He.
+5. **C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models** (2023). Co-author. Published at NeurIPS 2023 (Neural Information Processing Systems). Authors: Yuzhen Huang, Yuzhuo Bai, Zhihao Zhu, Junlei Zhang, Jinghan Zhang, Tangjun Su, Junteng Liu, Chuancheng Lv, Yikai Zhang, Jiayi Lei, Yao Fu, Maosong Sun, Junxian He.
+6. **Composing Parameter-Efficient Modules with Arithmetic Operations** (2023). Co-author. Published at NeurIPS 2023 (Neural Information Processing Systems). Authors: Jinghan Zhang, Shiqi Chen, Junteng Liu, Junxian He.
 
 ## Contact
 
