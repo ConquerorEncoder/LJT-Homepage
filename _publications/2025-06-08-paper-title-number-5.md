@@ -3,10 +3,10 @@ title: "SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning L
 collection: publications
 category: conferences
 permalink: /publication/synlogic-synthesizing-verifiable-reasoning-data-at-scale-for-learning-logical-reasoning-and-beyond
-excerpt: 'First author. Published on Arxiv.'
+excerpt: 'First author. Published on Arxiv. Has a GitHub code repository.'
 date: 2025-01-01
 venue: 'Arxiv'
 citation: 'Junteng Liu, Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He. "SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond." Arxiv, 2025.'
 ---
 
-First author. Published on Arxiv.
+First author. Published on Arxiv. Has a GitHub code repository.
