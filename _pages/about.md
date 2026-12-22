@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a first-year Ph.D. candidate in the [HKUST NLP Group](https://hkust-nlp.group/) at the Hong Kong University of Science and Technology (HKUST), advised by [Professor Junxian He](https://junxianh.com/). My research focuses on natural language processing and machine learning.
+I am a first-year Ph.D. candidate in the HKUST NLP Group at the Hong Kong University of Science and Technology (HKUST), advised by Professor Junxian He. My research focuses on natural language processing and machine learning.
 
 Research Interests
 ======
@@ -25,13 +25,11 @@ Academic Background
 Research Experience
 ======
 - **Research Intern**, MINIMAX (February 2025 - Present)
-- **Research Intern**, Tencent WXG (June 2024 - September 2024), advised by [Zifei Shan](https://github.com/)
-- **Research Intern**, Shanghai AI Lab (June 2023 - December 2023), advised by [Prof. Yu Cheng](https://www.yccheng.com/)
+- **Research Intern**, Tencent WXG (June 2024 - September 2024), advised by Zifei Shan
+- **Research Intern**, Shanghai AI Lab (June 2023 - December 2023), advised by Prof. Yu Cheng
 
 Publications
 ======
-\* indicates equal contribution or as noted.
-
 1. **SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond** (2025)
    **Junteng Liu**, Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He. *Arxiv*.
 
